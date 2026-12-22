@@ -1253,8 +1253,6 @@ input, textarea {
 
   <p class="section-label">Mes del festejo</p>
   <div class="opts" id="opts-mes-cumple">
-    <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-cumple" id="mc-octu" value="diciembre" onchange="calcCumple()">
-    <label class="opt-label lowcost-label" for="mc-octu">Diciembre <span class="lowcost-badge">LOW COST · ÚLTIMAS FECHAS</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-cumple" id="mc-ene" value="enero" onchange="calcCumple()">
     <label class="opt-label lowcost-label" for="mc-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-cumple" id="mc-feb" value="ene_feb" onchange="calcCumple()">
@@ -1756,8 +1754,6 @@ input, textarea {
 
   <p class="section-label">Mes del festejo</p>
   <div class="opts">
-    <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-9a12" id="m9-octu" value="diciembre" onchange="calc9a12()">
-    <label class="opt-label lowcost-label" for="m9-octu">Diciembre <span class="lowcost-badge">LOW COST · ÚLTIMAS FECHAS</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-9a12" id="m9-ene" value="enero" onchange="calc9a12()">
     <label class="opt-label lowcost-label" for="m9-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-9a12" id="m9-feb" value="ene_feb" onchange="calc9a12()">
@@ -2239,8 +2235,6 @@ input, textarea {
 
   <p class="section-label">Mes del evento</p>
   <div class="opts">
-    <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-bautismo" id="mb-octu" value="diciembre" onchange="calcBautismo()">
-    <label class="opt-label lowcost-label" for="mb-octu">Diciembre <span class="lowcost-badge">LOW COST · ÚLTIMAS FECHAS</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-bautismo" id="mb-ene" value="enero" onchange="calcBautismo()">
     <label class="opt-label lowcost-label" for="mb-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-bautismo" id="mb-feb" value="ene_feb" onchange="calcBautismo()">
@@ -3170,9 +3164,9 @@ input, textarea {
 
 <script>
 // ── PRECIOS ──
-var PRECIOS_CUMPLE = {"diciembre":{"label":"Diciembre 2026","fds":650000,"semana_t":650000,"semana_m":650000,"manana":650000,"lowcost":true,"antes":{"fds":750000,"semana_t":720000,"semana_m":620000,"manana":620000}},"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":690000,"manana":690000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
-var PRECIOS_9A12   = {"diciembre":{"label":"Diciembre 2026","fds":650000,"semana_t":650000,"semana_m":650000,"manana":650000,"lowcost":true,"antes":{"fds":750000,"semana_t":720000,"semana_m":620000,"manana":620000}},"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":690000,"manana":690000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
-var PRECIOS_BAUTISMO = {"diciembre":{"label":"Diciembre 2026","fds":650000,"semana_t":650000,"semana_m":650000,"manana":650000,"lowcost":true,"antes":{"fds":720000,"semana_t":690000,"semana_m":590000,"manana":590000}},"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":690000,"manana":690000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":760000,"semana_t":730000,"semana_m":630000,"manana":630000},"abril":{"label":"Abril 2027","fds":820000,"semana_t":790000,"semana_m":720000,"manana":720000}};
+var PRECIOS_CUMPLE = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
+var PRECIOS_9A12   = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
+var PRECIOS_BAUTISMO = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":760000,"semana_t":730000,"semana_m":630000,"manana":630000},"abril":{"label":"Abril 2027","fds":820000,"semana_t":790000,"semana_m":720000,"manana":720000}};
 var PRECIO_EGRESA_POR_EGRESADITO = 60000;
 
 function fmt(n) { return n.toLocaleString("es-AR"); }
