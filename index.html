@@ -1254,7 +1254,7 @@ input, textarea {
   <p class="section-label">Mes del festejo</p>
   <div class="opts" id="opts-mes-cumple">
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-cumple" id="mc-ene" value="enero" onchange="calcCumple()">
-    <label class="opt-label lowcost-label" for="mc-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN</span></label>
+    <label class="opt-label lowcost-label" for="mc-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN · ÚLTIMAS FECHAS</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-cumple" id="mc-feb" value="ene_feb" onchange="calcCumple()">
     <label class="opt-label lowcost-label" for="mc-feb">Febrero 2027 <span class="precio2026-badge">A PRECIO 2026</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-cumple" id="mc-mar" value="marzo" onchange="calcCumple()">
@@ -1288,6 +1288,7 @@ input, textarea {
         <span class="precio-hero-moneda">$</span><span id="rcc-total"></span>
       </div>
       <div class="precio-hero-nota" id="rcc-nota"></div>
+      <div class="precio-hero-nota" id="rcc-aviso" style="display:none;color:#D6336C;font-weight:600;"></div>
       <div id="rcc-manana" style="display:none; margin-top:10px; padding:10px 12px; background:#FFF4E8; border-radius:10px; font-size:11.5px; color:#9A5A1E; line-height:1.5; text-align:left;">
         ☀️ <strong>Turno mañana (desayuno):</strong> duración 2hs. Para los niños: mini arrocitas + alfajorcitos de maicena + agua saborizada y agua común (no incluye nuggets ni pizza).
       </div>
@@ -1758,7 +1759,7 @@ input, textarea {
   <p class="section-label">Mes del festejo</p>
   <div class="opts">
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-9a12" id="m9-ene" value="enero" onchange="calc9a12()">
-    <label class="opt-label lowcost-label" for="m9-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN</span></label>
+    <label class="opt-label lowcost-label" for="m9-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN · ÚLTIMAS FECHAS</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-9a12" id="m9-feb" value="ene_feb" onchange="calc9a12()">
     <label class="opt-label lowcost-label" for="m9-feb">Febrero 2027 <span class="precio2026-badge">A PRECIO 2026</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-9a12" id="m9-mar" value="marzo" onchange="calc9a12()">
@@ -1792,6 +1793,7 @@ input, textarea {
         <span class="precio-hero-moneda">$</span><span id="r9-total"></span>
       </div>
       <div class="precio-hero-nota" id="r9-nota"></div>
+      <div class="precio-hero-nota" id="r9-aviso" style="display:none;color:#D6336C;font-weight:600;"></div>
     </div>
     <div class="desglose">
       <div class="des-item">
@@ -2242,7 +2244,7 @@ input, textarea {
   <p class="section-label">Mes del evento</p>
   <div class="opts">
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-bautismo" id="mb-ene" value="enero" onchange="calcBautismo()">
-    <label class="opt-label lowcost-label" for="mb-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN</span></label>
+    <label class="opt-label lowcost-label" for="mb-ene">Enero 2027 <span class="promo-badge">PROMOCIÓN · ÚLTIMAS FECHAS</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-bautismo" id="mb-feb" value="ene_feb" onchange="calcBautismo()">
     <label class="opt-label lowcost-label" for="mb-feb">Febrero 2027 <span class="precio2026-badge">A PRECIO 2026</span></label>
     <input class="opt-input" type="radio" onclick="toggleRadio(this)" name="mes-bautismo" id="mb-mar" value="marzo" onchange="calcBautismo()">
@@ -2276,6 +2278,7 @@ input, textarea {
         <span class="precio-hero-moneda">$</span><span id="rb-total"></span>
       </div>
       <div class="precio-hero-nota" id="rb-nota"></div>
+      <div class="precio-hero-nota" id="rb-aviso" style="display:none;color:#D6336C;font-weight:600;"></div>
     </div>
     <div class="desglose">
       <div class="des-item">
@@ -3174,9 +3177,9 @@ input, textarea {
 
 <script>
 // ── PRECIOS ──
-var PRECIOS_CUMPLE = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
-var PRECIOS_9A12   = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
-var PRECIOS_BAUTISMO = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN","antes":{"fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":760000,"semana_t":730000,"semana_m":630000,"manana":630000},"abril":{"label":"Abril 2027","fds":820000,"semana_t":790000,"semana_m":720000,"manana":720000}};
+var PRECIOS_CUMPLE = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN · últimas fechas","aviso":"Válido para las últimas fechas disponibles de enero","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
+var PRECIOS_9A12   = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN · últimas fechas","aviso":"Válido para las últimas fechas disponibles de enero","antes":{"fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":750000,"semana_t":720000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":790000,"semana_t":760000,"semana_m":660000,"manana":660000},"abril":{"label":"Abril 2027","fds":850000,"semana_t":820000,"semana_m":720000,"manana":720000}};
+var PRECIOS_BAUTISMO = {"enero":{"label":"Enero 2027","fds":690000,"semana_t":690000,"semana_m":650000,"manana":650000,"lowcost":true,"etiqueta":"🎉 PROMOCIÓN · últimas fechas","aviso":"Válido para las últimas fechas disponibles de enero","antes":{"fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000}},"ene_feb":{"label":"Febrero 2027","fds":720000,"semana_t":690000,"semana_m":650000,"manana":650000},"marzo":{"label":"Marzo 2027","fds":760000,"semana_t":730000,"semana_m":630000,"manana":630000},"abril":{"label":"Abril 2027","fds":820000,"semana_t":790000,"semana_m":720000,"manana":720000}};
 var PRECIO_EGRESA_POR_EGRESADITO = 60000;
 
 function fmt(n) { return n.toLocaleString("es-AR"); }
@@ -3243,6 +3246,9 @@ function calcCumple() {
   var notaEl_rcc = document.getElementById("rcc-nota");
   notaEl_rcc.textContent = (dia.value === "basico") ? "Aplica solo para fechas específicas" : (p.label + " · abonando en efectivo");
   notaEl_rcc.style.color = (dia.value === "basico") ? "#fa6f2c" : "";
+  var avisoEl_rcc = document.getElementById("rcc-aviso");
+  avisoEl_rcc.textContent = p.aviso || "";
+  avisoEl_rcc.style.display = (p.aviso && dia.value !== "basico") ? "block" : "none";
   var antesEl = document.getElementById("rcc-antes");
   if (p.lowcost && p.antes && p.antes[dia.value] > total) {
     var etiqueta = p.etiqueta || "⏰ LOW COST · últimas fechas";
@@ -3292,6 +3298,9 @@ function calc9a12() {
   var notaEl_r9 = document.getElementById("r9-nota");
   notaEl_r9.textContent = (dia.value === "basico") ? "Aplica solo para fechas específicas" : (p.label + " · abonando en efectivo");
   notaEl_r9.style.color = (dia.value === "basico") ? "#fa6f2c" : "";
+  var avisoEl_r9 = document.getElementById("r9-aviso");
+  avisoEl_r9.textContent = p.aviso || "";
+  avisoEl_r9.style.display = (p.aviso && dia.value !== "basico") ? "block" : "none";
   var antesEl9 = document.getElementById("r9-antes");
   if (p.lowcost && p.antes && p.antes[dia.value] > total) {
     var etiqueta9 = p.etiqueta || "⏰ LOW COST · últimas fechas";
@@ -3339,6 +3348,9 @@ function calcBautismo() {
   var notaEl_rb = document.getElementById("rb-nota");
   notaEl_rb.textContent = (dia.value === "basico") ? "Aplica solo para fechas específicas" : (p.label + " · abonando en efectivo");
   notaEl_rb.style.color = (dia.value === "basico") ? "#fa6f2c" : "";
+  var avisoEl_rb = document.getElementById("rb-aviso");
+  avisoEl_rb.textContent = p.aviso || "";
+  avisoEl_rb.style.display = (p.aviso && dia.value !== "basico") ? "block" : "none";
   var antesElB = document.getElementById("rb-antes");
   if (p.lowcost && p.antes && p.antes[dia.value] > total) {
     antesElB.innerHTML = "Antes $" + fmt(p.antes[dia.value]) + "<span class='lc-tag'>" + (p.etiqueta || "⏰ LOW COST · últimas fechas") + "</span>";
